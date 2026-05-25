@@ -1,0 +1,17 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: mascota
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mascota_db
+    username: postgres
+    password: uuuu
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true

@@ -1,0 +1,52 @@
+pruebas postman
+PRUEBA 1: Crear Mascotas (Microservicio 1 - Puerto 8081)
+ url --> http://localhost:8081/api/v1/mascotas
+   JSON
+ {
+    "nombre": "Firulais",
+    "especie": "Perro",
+    "raza": "Mestizo",
+    "edad": 3,
+    "nombreDuenio": "Juan Perez"
+ }
+ {
+    "nombre": "Michi",
+    "especie": "Gato",
+    "raza": "Siames",
+    "edad": 2,
+    "nombreDuenio": "Ana Gomez"
+ }
+
+PRUEBA 2: Crear Citas con OpenFeign (Microservicio 2 - Puerto 8082)
+ url --> http://localhost:8082/api/v1/citas
+  
+  JSON
+ {
+    "mascotaId": 1,
+    "motivo": "Vacuna anual",
+    "fechaCita": "2026-05-28"
+}
+
+
+2. Probar la regla de negocio (Mascota que NO existe)
+  JSON
+  {
+    "mascotaId": 99,
+    "motivo": "Baño y corte",
+    "fechaCita": "2026-05-30"
+ }
+ 
+PRUEBA 3: Editar y Eliminar Citas
+ url --> http://localhost:8082/api/v1/citas/1
+  JSON
+  {
+    "mascotaId": 2,
+    "motivo": "Revisión general",
+    "fechaCita": "2026-06-01"
+ }
+ 
+ 2. Eliminar la cita
+ Método: DELETE
+ URL: http://localhost:8082/api/v1/citas/1
+ 
+ 
